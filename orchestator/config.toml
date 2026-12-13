@@ -1,0 +1,15 @@
+default_subject = "commands.general"
+
+[domains.general]
+subject = "commands.general"
+commands = ["8ball", "ping", "userinfo", "ban", "kick", "help"]
+
+[domains.music]
+subject = "commands.music"
+commands = ["play", "skip", "queue", "stop"]
+
+[events.VOICE_STATE_UPDATE]
+subject = ["events.voice"]
+
+[events.MESSAGE_CREATE]
+subject = "events.messages"

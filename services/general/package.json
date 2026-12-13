@@ -1,0 +1,23 @@
+{
+  "name": "general",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "typecheck": "bun check"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^7"
+  },
+  "dependencies": {
+    "@discordjs/builders": "^1.15.0",
+    "@discordjs/rest": "^2.6.3",
+    "@nats-io/transport-node": "^3.5.0",
+    "discord-api-types": "^0.38.63",
+    "dotenv": "^18.0.10",
+    "pino": "^10.4.0"
+  }
+}

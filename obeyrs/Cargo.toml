@@ -1,0 +1,15 @@
+[package]
+name = "obeyrs"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+async-nats = "0.53.0"
+dotenv = "0.15.0"
+serde = "1.0.230"
+serde_json = "1.0.157"
+serenity = "0.12.5"
+tokio = { version = "1.54.1", features = ["full"] }
+tracing = "0.1.44"
+tracing-subscriber = "0.3.23"
+uuid = { version = "1.29.3", features = ["v4"] }
